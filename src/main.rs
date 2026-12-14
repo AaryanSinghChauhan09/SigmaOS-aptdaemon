@@ -21,9 +21,7 @@ fn fail(msg: impl std::fmt::Display) -> ExitCode {
     ExitCode::FAILURE
 }
 
-fn usage() -> ! {
-    eprintln!(
-        "usage: sigmaos-aptdaemon <command>\n\
+const USAGE: &str = "usage: sigmaos-aptdaemon <command>\n\
          \n\
          commands:\n\
          \x20 search <query>\n\
@@ -33,15 +31,22 @@ fn usage() -> ! {
          \x20 simulate-install <pkg...>\n\
          \x20 install <pkg...>\n\
          \x20 remove <pkg...>\n\
-         \x20 upgrade <pkg>"
-    );
+         \x20 upgrade <pkg>";
+
+fn usage() -> ! {
+    eprintln!("{USAGE}");
     std::process::exit(2);
+}
+
+fn help() -> ! {
+    println!("{USAGE}");
+    std::process::exit(0);
 }
 
 fn main() -> ExitCode {
     let args: Vec<String> = std::env::args().skip(1).collect();
     if args.iter().any(|a| a == "--help" || a == "-h") {
-        usage();
+        help();
     }
     let daemon = AptDaemon::new();
     let Some(cmd) = args.first().map(String::as_str) else {

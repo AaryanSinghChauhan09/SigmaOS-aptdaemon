@@ -1,6 +1,6 @@
 ---
 name: sigmaos-aptdaemon-maintenance
-description: Maintain SigmaOS-aptdaemon (system): APT daemon component for SigmaOS
+description: "Maintain SigmaOS-aptdaemon (system): APT daemon component for SigmaOS"
 ---
 
 # SigmaOS-aptdaemon Maintenance & Parity Skill

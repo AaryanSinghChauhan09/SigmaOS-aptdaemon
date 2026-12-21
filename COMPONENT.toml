@@ -3,7 +3,7 @@ name = "SigmaOS-aptdaemon"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "APT daemon component for SigmaOS"
+description = "APT package-management backend"
 upstream = []
 
 [contract]

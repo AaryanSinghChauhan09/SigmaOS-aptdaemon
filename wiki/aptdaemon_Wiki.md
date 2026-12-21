@@ -1,6 +1,6 @@
 # SigmaOS-aptdaemon Component Wiki
 
-APT daemon component for SigmaOS
+APT package-management backend
 
 ## Overview
 

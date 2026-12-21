@@ -7,7 +7,7 @@ description = "APT package-management backend"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-aptdaemon"]
 depends_on = ["SigmaOS-system"]
 
 [maturity]

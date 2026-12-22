@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** APT daemon component for SigmaOS
+- **Description:** APT package-management backend
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-aptdaemon` · Version `0.1.0` · Kind `daemon` · Category `System Services`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

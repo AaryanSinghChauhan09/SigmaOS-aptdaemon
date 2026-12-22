@@ -1,6 +1,6 @@
 # SigmaOS-aptdaemon
 
-- **Description:** APT daemon component for SigmaOS
+- **Description:** APT package-management backend
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~381 non-empty LOC
 - **Tests:** `tests/` present

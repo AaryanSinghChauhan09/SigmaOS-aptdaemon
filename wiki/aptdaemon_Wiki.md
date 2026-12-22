@@ -6,7 +6,7 @@ APT package-management backend
 
 SigmaOS-aptdaemon is a SigmaOS component. **Language:** rust · **Tier:** 2 · **Stability:** beta
 
-**Provides:** `component`
+**Provides:** `sigmaos-aptdaemon`
 
 **Depends on:** `SigmaOS-system`
 

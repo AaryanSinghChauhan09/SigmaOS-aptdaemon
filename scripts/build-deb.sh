@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: APT package-management backend
- APT package-management backend
+ SigmaOS component: APT package-management backend
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
